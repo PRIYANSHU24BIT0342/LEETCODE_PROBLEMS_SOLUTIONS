@@ -1,18 +1,20 @@
 class Solution {
     public int findNumbers(int[] nums) {
         int count =0;
-        int digits=0;
+        
         for(int i =0;i<nums.length;i++){
-            while(nums[i]>0){
-                int a =nums[i]/10;
-                nums[i]=a;
+            int c=nums[i];
+            int digits=0;
+            while(c>0){
+                int a =c/10;
+                c=a;
                 digits++;
 
             }
             if(digits%2==0){
                 count++;
             }
-            digits=0;
+            
         }
     return count;
 
